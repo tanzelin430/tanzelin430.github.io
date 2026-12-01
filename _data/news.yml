@@ -40,12 +40,14 @@
   image_fit: "contain"
   image_alt: "SKT overview"
   description: >-
-    We released [SKT](https://arxiv.org/abs/2608.02287), a verified synthetic-data pipeline for training language-model agents to identify, apply, and coordinate reusable skills at scale.
+    We released [SKT](https://arxiv.org/abs/2608.02287), a verified synthetic-data pipeline for training language-model agents to identify, apply, and coordinate reusable skills at scale. Accepted to [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/).
   resources:
     - label: "Paper"
       url: "https://arxiv.org/abs/2608.02287"
     - label: "HF Dataset"
       url: "https://huggingface.co/datasets/Artemis0430/skilleval-v1"
+    - label: "AAAI"
+      url: "https://aaai.org/conference/aaai/aaai-27/"
 
 - date: "2026.06"
   datetime: "2026-06"
